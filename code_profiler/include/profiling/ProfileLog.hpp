@@ -1,5 +1,5 @@
-#ifndef PROFILING_PROFILELOG_H_
-#define PROFILING_PROFILELOG_H_
+#ifndef PROFILING_PROFILELOG_HPP_
+#define PROFILING_PROFILELOG_HPP_
 
 #include <iostream>
 #include <map>
@@ -15,4 +15,4 @@ public:
     static void PrintLog(std::vector<std::map<std::string, Statistics>*>& stats, double totalTime);
 };
 
-#endif // PROFILING_PROFILELOG_H_
+#endif // PROFILING_PROFILELOG_HPP_

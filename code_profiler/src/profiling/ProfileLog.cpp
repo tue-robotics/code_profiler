@@ -1,5 +1,5 @@
-#include "profiling/ProfileLog.h"
-#include "profiling/Profiler.h"
+#include "profiling/ProfileLog.hpp"
+#include "profiling/Profiler.hpp"
 
 #include <iomanip>
 #include <ios>

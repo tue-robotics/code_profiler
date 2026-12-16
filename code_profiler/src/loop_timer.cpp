@@ -1,4 +1,4 @@
-#include "tue/profiling/loop_timer.h"
+#include "tue/profiling/loop_timer.hpp"
 
 #include <cstdlib>
 

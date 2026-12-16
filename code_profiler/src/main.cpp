@@ -1,5 +1,5 @@
-#include "profiling/Profiler.h"
-#include "profiling/Timer.h"
+#include "profiling/Profiler.hpp"
+#include "profiling/Timer.hpp"
 
 #include <iostream>
 #include <thread>

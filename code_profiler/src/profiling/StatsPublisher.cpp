@@ -1,4 +1,4 @@
-#include "profiling/StatsPublisher.h"
+#include "profiling/StatsPublisher.hpp"
 
 #include <code_profiler_interfaces/msg/statistics.hpp> // IWYU pragma: keep
 #include <iostream>

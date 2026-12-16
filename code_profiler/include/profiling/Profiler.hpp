@@ -1,8 +1,8 @@
-#ifndef PROFILER_H
-#define PROFILER_H
+#ifndef PROFILER_HPP
+#define PROFILER_HPP
 
-#include "profiling/ProfileLog.h"
-#include "Timer.h"
+#include "profiling/ProfileLog.hpp"
+#include "Timer.hpp"
 
 #include <algorithm>
 #include <map>

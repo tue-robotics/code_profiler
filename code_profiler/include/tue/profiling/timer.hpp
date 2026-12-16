@@ -12,8 +12,8 @@
 // Copyright (c) 2003 Song Ho Ahn
 //////////////////////////////////////////////////////////////////////////////
 
-#ifndef TUE_PROFILING_TIMER_H_
-#define TUE_PROFILING_TIMER_H_
+#ifndef TUE_PROFILING_TIMER_HPP_
+#define TUE_PROFILING_TIMER_HPP_
 
 #ifdef WIN32 // Windows system specific
 #include <windows.h>
@@ -129,4 +129,4 @@ private:
 #define TIMER_STOP(x)   (t.printLastElapsedTime(x))
 #define TIMER_STOP_M(x) (t.printLastElapsedTimeMSec(x))
 
-#endif // TUE_PROFILING_TIMER_H_
+#endif // TUE_PROFILING_TIMER_HPP_

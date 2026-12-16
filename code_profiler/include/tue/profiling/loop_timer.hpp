@@ -1,8 +1,8 @@
-#ifndef TUE_PROFILING_LOOP_TIMER_H_
-#define TUE_PROFILING_LOOP_TIMER_H_
+#ifndef TUE_PROFILING_LOOP_TIMER_HPP_
+#define TUE_PROFILING_LOOP_TIMER_HPP_
 
 #include <iostream>
-#include <tue/profiling/timer.h>
+#include <tue/profiling/timer.hpp>
 
 namespace tue
 {
@@ -85,4 +85,4 @@ public:
 
 } // namespace tue
 
-#endif // TUE_PROFILING_LOOP_TIMER_H_
+#endif // TUE_PROFILING_LOOP_TIMER_HPP_

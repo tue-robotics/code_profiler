@@ -1,5 +1,5 @@
-#include "tue/profiling/scoped_timer.h"
-#include "tue/profiling/profiler.h"
+#include "tue/profiling/scoped_timer.hpp"
+#include "tue/profiling/profiler.hpp"
 
 #include <string>
 

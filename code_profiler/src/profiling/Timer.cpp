@@ -12,7 +12,7 @@
 // Copyright (c) 2003 Song Ho Ahn
 //////////////////////////////////////////////////////////////////////////////
 
-#include "profiling/Timer.h"
+#include "profiling/Timer.hpp"
 
 #include <chrono>
 #include <iostream>

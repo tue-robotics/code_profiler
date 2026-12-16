@@ -1,5 +1,5 @@
-#ifndef TUE_PROFILING_ROS_PROFILE_PUBLISHER_H_
-#define TUE_PROFILING_ROS_PROFILE_PUBLISHER_H_
+#ifndef TUE_PROFILING_ROS_PROFILE_PUBLISHER_HPP_
+#define TUE_PROFILING_ROS_PROFILE_PUBLISHER_HPP_
 
 #include <rclcpp/rclcpp.hpp>
 #include <std_msgs/msg/string.hpp>

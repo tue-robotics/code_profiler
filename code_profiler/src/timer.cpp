@@ -12,7 +12,7 @@
 // Copyright (c) 2003 Song Ho Ahn
 //////////////////////////////////////////////////////////////////////////////
 
-#include "tue/profiling/timer.h"
+#include "tue/profiling/timer.hpp"
 
 #include <cstdlib>
 #include <iostream>
