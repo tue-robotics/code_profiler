@@ -1,2 +1,2 @@
-#include "profiling/Profiler.h"
-#include "profiling/ProfileLog.h"
+#include "profiling/Profiler.hpp"
+#include "profiling/ProfileLog.hpp"

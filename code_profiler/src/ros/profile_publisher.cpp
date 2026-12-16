@@ -1,5 +1,5 @@
-#include "tue/profiling/ros/profile_publisher.h"
-#include "tue/profiling/profiler.h"
+#include "tue/profiling/ros/profile_publisher.hpp"
+#include "tue/profiling/profiler.hpp"
 
 #include <rclcpp/node.hpp>
 #include <rclcpp/rclcpp.hpp> // IWYU pragma: keep

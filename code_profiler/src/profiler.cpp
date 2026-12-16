@@ -1,4 +1,4 @@
-#include "tue/profiling/profiler.h"
+#include "tue/profiling/profiler.hpp"
 
 #include <iostream>
 #include <string>

@@ -21,8 +21,8 @@ This package has been fully migrated to ROS2. It provides profiling utilities th
 The `ProfilePublisher` and `StatsPublisher` classes are designed to be usable by other libraries. They accept an `rclcpp::Node*` pointer during initialization:
 
 ```cpp
-#include <tue/profiling/profiler.h>
-#include <tue/profiling/ros/profile_publisher.h>
+#include <tue/profiling/profiler.hpp>
+#include <tue/profiling/ros/profile_publisher.hpp>
 
 // In your node class
 tue::Profiler profiler("my_profiler");

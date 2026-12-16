@@ -1,7 +1,7 @@
-#ifndef TUE_CODE_PROFILER_PROFILING_PROFILER_H_
-#define TUE_CODE_PROFILER_PROFILING_PROFILER_H_
+#ifndef TUE_CODE_PROFILER_PROFILING_PROFILER_HPP_
+#define TUE_CODE_PROFILER_PROFILING_PROFILER_HPP_
 
-#include "timer.h"
+#include "timer.hpp"
 #include <map>
 #include <string>
 

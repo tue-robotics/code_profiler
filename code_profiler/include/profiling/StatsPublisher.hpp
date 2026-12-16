@@ -1,5 +1,5 @@
-#ifndef code_profiler_STATS_PUBLISHER_H_
-#define code_profiler_STATS_PUBLISHER_H_
+#ifndef code_profiler_STATS_PUBLISHER_HPP_
+#define code_profiler_STATS_PUBLISHER_HPP_
 
 #include <code_profiler_interfaces/msg/statistics.hpp>
 #include <map>
@@ -7,7 +7,7 @@
 #include <stack>
 #include <string>
 
-#include "profiling/Timer.h"
+#include "profiling/Timer.hpp"
 
 struct ScopeStat
 {
